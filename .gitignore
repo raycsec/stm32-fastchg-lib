@@ -1,0 +1,12 @@
+build/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+.DS_Store
+compile_commands.json
+.vscode/
+*.swp
